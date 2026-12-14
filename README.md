@@ -32,11 +32,11 @@
 ## Screenshots
 
 <p align="center">
-  <img src="docs/images/screenshot-player-dark.png" alt="tapedot Now Playing Dark Mode" width="30%" />
+  <img src="docs/images/screenshot-player-dark.jpeg" alt="tapedot Now Playing Dark Mode" width="30%" />
   &nbsp;&nbsp;
-  <img src="docs/images/screenshot-library-dark.png" alt="tapedot Library View" width="30%" />
+  <img src="docs/images/screenshot-library-dark.jpeg" alt="tapedot Library View" width="30%" />
   &nbsp;&nbsp;
-  <img src="docs/images/screenshot-player-light.png" alt="tapedot Now Playing Light Mode" width="30%" />
+  <img src="docs/images/screenshot-player-light.jpeg" alt="tapedot Now Playing Light Mode" width="30%" />
 </p>
 
 | Now Playing (Dark Mode) | Library & Mini-Player | Now Playing (Light Mode) |
